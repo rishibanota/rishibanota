@@ -1,0 +1,36 @@
+name: Update Sponsors in README
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 3 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  sponsors:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Generate sponsor wall
+        uses: JamesIves/github-sponsors-readme-action@v1
+        with:
+          token: ${{ secrets.SPONSORS_TOKEN }}
+          file: README.md
+          marker: sponsors
+          fallback: "<i>No sponsors yet — you could be the first! 💖</i>"
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- README.md; then
+            echo "No sponsor changes"
+            exit 0
+          fi
+          git add README.md
+          git commit -m "chore: update sponsors in README"
+          git push
