@@ -1,11 +1,14 @@
 # Hi 👋 I'm Rishi Banota
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=00C2FF&center=true&vCenter=true&width=650&lines=Software+Builder+%26+Student;Python+%7C+Android+%7C+Cloudflare+Workers;200%2B+Micro-Tools+Shipped;Always+Building+%26+Contributing+Daily!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=00C2FF&center=true&vCenter=true&width=650&lines=Software+Builder+%26+Student;Python+%7C+Flutter+%7C+Android+%7C+Cloudflare;200%2B+Micro-Tools+%26+Mobile+Apps+Shipped;Always+Building+%26+Contributing+Daily!" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <a href="https://pocketai.pages.dev/"><img src="https://img.shields.io/badge/🤖_PocketAI-On--Device_AI-00D26A?style=for-the-badge&logoColor=white"/></a>
+  <a href="https://www.amazon.com/dp/B0HTKHC76D"><img src="https://img.shields.io/badge/📄_FormReady_KB-Amazon_Appstore-FF9900?style=for-the-badge&logo=amazon&logoColor=white"/></a>
+  <a href="https://github.com/rishibanota/scansend-app"><img src="https://img.shields.io/badge/📡_ScanSend-QR_File_Transfer-00B4D8?style=for-the-badge&logoColor=white"/></a>
+  <a href="https://rishienterprises.pages.dev/"><img src="https://img.shields.io/badge/📱_Rishi_Enterprises-Android_Hub-38BDF8?style=for-the-badge&logo=android&logoColor=white"/></a>
   <a href="https://rishibanota.github.io/rishibanota/"><img src="https://img.shields.io/badge/🌐_Interactive_Portfolio-Live_Site-00FFA3?style=for-the-badge&logoColor=black"/></a>
   <a href="https://strumlab.pages.dev/"><img src="https://img.shields.io/badge/🎸_Strum_Lab-Free_Guitar_Tuner-7928CA?style=for-the-badge&logoColor=white"/></a>
   <a href="https://rbxassets.pages.dev/"><img src="https://img.shields.io/badge/🧱_rbxassets-Roblox_Storefront-00A2FF?style=for-the-badge&logo=roblox&logoColor=white"/></a>
@@ -22,10 +25,10 @@
 I'm an **Information Technology student** at Mumbai University (SSJCOE, 2024–2028) with a relentless passion for building useful, real-world software. I turn everyday digital friction into functional web tools, automated scrapers, Android utilities, and playful interactive experiences.
 
 - 🎓 **Education:** B.E. in Information Technology, SSJCOE, Mumbai University
-- 💻 **What I Do:** Build fast, edge-hosted web tools, Python automation systems, Android utilities, and game mechanics
+- 💻 **What I Do:** Build fast, edge-hosted web tools, Python automation systems, Flutter &amp; Android utilities (under **Rishi Enterprises**), and game mechanics
 - 🌟 **Daily Coding & Open Source:** Love building in public, writing clean code, and contributing actively to GitHub
 - 📖 **Published Author:** Authored *[1000 Amazing Facts](https://notionpress.com/in/read/1000-amazing-facts)* on Notion Press — **19 sales milestone reached at ₹120/copy!**
-- 🎮 **Roblox Creator:** Built 10+ interactive experiences — **UGC Grinders** achieved a **1,200 Robux community donation milestone!**
+- 🎮 **Roblox Creator:** Built 11 interactive experiences — **FREE UGC! [SLAP & BATTLE SIMULATOR]** (formerly *UGC Grinders*) achieved a **1,200 Robux community donation milestone!**
 - ✍️ **Writing:** Tech essays, build breakdowns, and developer guides on [Medium (@rishibanota)](https://medium.com/@rishibanota)
 - 💼 **Status:** Open to internship and collaborative software engineering opportunities
 
@@ -37,12 +40,15 @@ Here are a few selected projects that showcase how I like to design, architect, 
 
 | Project | Description | Stack / Links |
 | :--- | :--- | :--- |
+| **📄 [FormReady KB](https://www.amazon.com/dp/B0HTKHC76D)** | On-device Android utility to resize exam photos, signatures (auto white-margin trim), and PDFs to exact KB limits and pixel dimensions for SSC, UPSC, IBPS, and job forms. | `Flutter` · `Android` · `On-Device Processing`<br>[Amazon Appstore ↗](https://www.amazon.com/dp/B0HTKHC76D) · [GitHub ↗](https://github.com/rishibanota/formreadykb-app) · [itch.io ↗](https://rishigamer20062.itch.io/formready-kb) |
+| **📡 [ScanSend](https://github.com/rishibanota/scansend-app)** | Zero-install local Wi-Fi QR file, link, and APK transfer receiver for Android phones, tablets, Fire Tablets, and Fire TV — no companion app required on the sender. | `Flutter` · `Android / Fire TV` · `Local HTTP`<br>[GitHub / APK ↗](https://github.com/rishibanota/scansend-app) · [itch.io ↗](https://rishigamer20062.itch.io/scansend-qr-file-apk-transfer) · [Demo ↗](https://www.youtube.com/watch?v=i_HFgcZduuk) |
 | **⚡ [ToolMint](https://toolmint.rishibanota.workers.dev/)** | All-in-one suite of **200+ practical micro-tools**, calculators, converters, file inspectors, and encoders running instantly at the edge with zero bloat. | `Cloudflare Workers` · `Edge KV` · `Vanilla JS`<br>[Live Site ↗](https://toolmint.rishibanota.workers.dev/) |
-| **🤖 [PocketAI](https://pocketai.pages.dev/)** | Private on-device AI workspace for Android running open-source LLMs locally with llama.cpp native GGUF engine. 100% offline, zero cloud inference, zero telemetry. | `Android` · `llama.cpp GGUF` · `Local AI`<br>[Live Site ↗](https://pocketai.pages.dev/) · [Download APK ↗](https://github.com/rishibanota/pocketai-app-download) |
+| **🤖 [PocketAI](https://pocketai.pages.dev/)** | Private on-device AI workspace for Android running open-source LLMs locally with llama.cpp native GGUF engine. 100% offline, zero cloud inference, zero telemetry. | `Android` · `llama.cpp GGUF` · `Local AI`<br>[Live Site ↗](https://pocketai.pages.dev/) · [Download APK ↗](https://github.com/rishibanota/pocketai-app-download) · [itch.io ↗](https://rishigamer20062.itch.io/pocketai-offline-ai-app) |
 | **🎸 [Strum Lab](https://strumlab.pages.dev/)** | Studio-grade browser guitar &amp; instrument workspace: 24 free tunings with real-time mic detection, pitch-preserving A/B practice looper, metronome, noise cleaner, and 31-band EQ. | `Web Audio API` · `React` · `Cloudflare Pages`<br>[Live Site ↗](https://strumlab.pages.dev/) |
 | **🧱 [rbxassets](https://rbxassets.pages.dev/)** | Dedicated digital web storefront designed and built by me for Roblox developers to inspect, preview, and download custom 3D models, game scripts, UI systems, and VFX with instant checkout. | `React` · `TypeScript` · `Cloudflare Pages`<br>[Live Storefront ↗](https://rbxassets.pages.dev/) |
 | **🎮 [Code Arcade](https://code-arcade-psi.vercel.app/)** | Gamified coding platform turning programming fundamentals into fast-paced mini-games: bug spotting, regex drills, binary puzzles, and speed typing. | `Next.js` · `React` · `Offline PWA`<br>[Live Game ↗](https://code-arcade-psi.vercel.app/) · [GitHub ↗](https://github.com/rishibanota/Code-Arcade) |
 | **🛍️ [TryKaro](https://trykaro.pages.dev/)** | Automated cross-store deal discovery platform scanning **40+ to 100+ stores** in a single query with smart discount sorting and bargain ranking. | `Cloudflare Pages` · `Web Scraping Pipeline`<br>[Live Site ↗](https://trykaro.pages.dev/) · [GitHub ↗](https://github.com/rishibanota/TryKaro) |
+| **🛒 [Blinkit & Zepto Items Sorter](https://github.com/rishibanota/BLINKIT-AND-ZEPTO-ITEMS-SORTER-EXTENSION)** | Chrome extension displaying true price per gram, ml, or piece on Blinkit and Zepto pages, sorting best-value packs first. | `JavaScript` · `Chrome Extension (MV3)`<br>[GitHub Repo ↗](https://github.com/rishibanota/BLINKIT-AND-ZEPTO-ITEMS-SORTER-EXTENSION) |
 | **🔍 [Bugseer](https://github.com/rishibanota/Bugseer)** | Automated code auditor and bug discovery tool designed to spot security issues and syntax discrepancies. | `Python` · `Static Code Analysis`<br>[GitHub Repo ↗](https://github.com/rishibanota/Bugseer) |
 | **📱 [Android Power ToolKit](https://github.com/rishibanota/Android-Power-ToolKit)** | Lightweight hardware diagnostics suite monitoring battery health, device sensors, and system memory with zero ads and zero tracking. | `Android SDK` · `System APIs`<br>[GitHub Repo ↗](https://github.com/rishibanota/Android-Power-ToolKit) |
 | **📊 [Crypto Stocks Scanner](https://crypto-stock-scanner.vercel.app/)** | Real-time crypto stocks price tracker and live market movement detector powered by Delta Exchange public APIs. | `HTML5` · `JavaScript` · `Delta APIs`<br>[Live App ↗](https://crypto-stock-scanner.vercel.app/) · [GitHub ↗](https://github.com/rishibanota/crypto-stocks-scanner) |
@@ -54,12 +60,12 @@ Here are a few selected projects that showcase how I like to design, architect, 
 - 📖 **First Book:** *[1000 Amazing Facts](https://notionpress.com/in/read/1000-amazing-facts)* — Published non-fiction paperback & eBook on Notion Press (**🎉 19 Sales Milestone at ₹120 each**)
 - 🎸 **Online Instrument Studio:** [Strum Lab (`strumlab.pages.dev`)](https://strumlab.pages.dev/) — Studio-grade browser tuner (24 free tunings), pitch-preserving practice looper, noise cleaner &amp; 31-band EQ
 - 🧱 **Roblox Asset Marketplace:** [rbxassets (`rbxassets.pages.dev`)](https://rbxassets.pages.dev/) — My dedicated storefront for Roblox creators offering verified models, systems, and game assets
-- 🎮 **Roblox & Indie Games:** [Roblox Profile](https://www.roblox.com/users/2887606723/profile/) & [itch.io (@rishigamer20062)](https://rishigamer20062.itch.io/) — 10+ games shipped; **UGC Grinders** achieved a **🎉 1,200 Robux player donation milestone!**
-- ▶️ **YouTube Channel:** [YouTube (@rishigameryt607)](https://youtube.com/@rishigameryt607) — gameplay (Currently Stopped)
+- 🎮 **Roblox & Indie Games:** [Roblox Profile](https://www.roblox.com/users/2887606723/profile/) & [itch.io (@rishigamer20062)](https://rishigamer20062.itch.io/) — 11 Roblox games shipped (including *IMPOSSIBLE TOUGH OBBY!*, *CART RUSH 3X!*, *Ganpati Seva*, and *FREE UGC! [SLAP & BATTLE SIMULATOR]* — formerly *UGC Grinders*, **🎉 1,200 Robux player donation milestone!**)
+- ▶️ **YouTube Channel:** [YouTube (@rishigameryt607)](https://youtube.com/@rishigameryt607) — App walkthroughs & gameplay
 - 🤖 **Reddit Community:** [Reddit (@CoderRishi)](https://www.reddit.com/u/CoderRishi/s/yDww3yw9KI) — Developer community discussions, project launches & updates
 - ✍️ **Technical Articles:** [Medium (@rishibanota)](https://medium.com/@rishibanota) — Engineering essays, project insights, and tutorials
 - 🛒 **Digital Storefront:** [Gumroad (@codewithrishi)](https://codewithrishi.gumroad.com/) — Developer tools, code templates, and software starters
-- 📱 **Mobile Store:** [Amazon Appstore — Rishi Games](https://www.amazon.com/s?i=mobile-apps&rh=p_4%3ARishi%2BGames&search-type=ss) — Published Android utilities & apps catalog
+- 📱 **Mobile Apps & Store:** [Rishi Enterprises App Hub (`rishienterprises.pages.dev`)](https://rishienterprises.pages.dev/) & [Amazon Appstore — Rishi Enterprises](https://www.amazon.com/s?i=mobile-apps&rh=p_4%3ARishi%2BEnterprises&search-type=ss) — Published Android utilities including FormReady KB, ScanSend, and PocketAI
 - 📝 **Educational Archive:** [Maharashtra HSC & School Textbooks Blog](https://maharashtrahscbooks.blogspot.com/) — Free state board textbook download portal for students (5th–12th Std)
 
 ---
@@ -68,12 +74,16 @@ Here are a few selected projects that showcase how I like to design, architect, 
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
   <img src="https://img.shields.io/badge/Luau-00A2FF?style=for-the-badge&logo=roblox&logoColor=white"/>
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Cloudflare_Pages-F38020?style=for-the-badge&logo=cloudflarepages&logoColor=white"/>
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
