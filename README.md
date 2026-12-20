@@ -1,22 +1,34 @@
 # Hi 👋 I'm Rishi Banota
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=00C2FF&center=true&vCenter=true&width=650&lines=Software+Builder+%26+Student;Python+%7C+Flutter+%7C+Android+%7C+Cloudflare;200%2B+Micro-Tools+%26+Mobile+Apps+Shipped;Always+Building+%26+Contributing+Daily!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=00C2FF&center=true&vCenter=true&width=650&lines=IT+Student+(2024%E2%80%932028);Python+%7C+Flutter+%7C+Android+%7C+Cloudflare;800%2B+Contributions+in+2026;Open+to+SDE+Internships" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://pocketai.pages.dev/"><img src="https://img.shields.io/badge/🤖_PocketAI-On--Device_AI-00D26A?style=for-the-badge&logoColor=white"/></a>
-  <a href="https://www.amazon.com/dp/B0HTKHC76D"><img src="https://img.shields.io/badge/📄_FormReady_KB-Amazon_Appstore-FF9900?style=for-the-badge&logo=amazon&logoColor=white"/></a>
-  <a href="https://github.com/rishibanota/scansend-app"><img src="https://img.shields.io/badge/📡_ScanSend-QR_File_Transfer-00B4D8?style=for-the-badge&logoColor=white"/></a>
-  <a href="https://rishienterprises.pages.dev/"><img src="https://img.shields.io/badge/📱_Rishi_Enterprises-Android_Hub-38BDF8?style=for-the-badge&logo=android&logoColor=white"/></a>
-  <a href="https://rishibanota.github.io/rishibanota/"><img src="https://img.shields.io/badge/🌐_Interactive_Portfolio-Live_Site-00FFA3?style=for-the-badge&logoColor=black"/></a>
-  <a href="https://strumlab.pages.dev/"><img src="https://img.shields.io/badge/🎸_Strum_Lab-Free_Guitar_Tuner-7928CA?style=for-the-badge&logoColor=white"/></a>
-  <a href="https://rbxassets.pages.dev/"><img src="https://img.shields.io/badge/🧱_rbxassets-Roblox_Storefront-00A2FF?style=for-the-badge&logo=roblox&logoColor=white"/></a>
-  <a href="https://toolmint.rishibanota.workers.dev"><img src="https://img.shields.io/badge/⚡_ToolMint-200+_Tools-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/></a>
-  <a href="https://medium.com/@rishibanota"><img src="https://img.shields.io/badge/✍️_Medium-Read_Articles-000000?style=for-the-badge&logo=medium&logoColor=white"/></a>
-  <a href="https://youtube.com/@rishigameryt607"><img src="https://img.shields.io/badge/▶️_YouTube-Channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
-  <a href="mailto:rishibanota837@gmail.com"><img src="https://img.shields.io/badge/✉️_Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <b>IT student · Indie Android &amp; Python developer · Mumbai, India</b><br/>
+  💼 <b>Open to SDE internships &amp; collaborations</b> —
+  <a href="mailto:rishibanota837@gmail.com">Email</a> ·
+  <a href="https://x.com/CoderRishi">X (@CoderRishi)</a> ·
+  <a href="https://www.linkedin.com/in/rishi-banota-584924417?utm_source=share_via&utm_content=profile&utm_medium=member_android">LinkedIn</a>
 </p>
+
+---
+
+## ✅ Proof of Work
+
+| Project | What it is | Traction & Links |
+| :--- | :--- | :--- |
+| **🛍️ TryKaro** | Cross-store deal discovery across 100+ online stores, sorted by real discounts | **7,600+ APK downloads** · [Live Site](https://trykaro.pages.dev/) · [GitHub](https://github.com/rishibanota/TryKaro) |
+| **🔍 Bugseer** | Offline bug-risk prediction for code repos — static analysis + git intelligence + local ML model | **5 ★** · `Python` · `MIT` · [GitHub](https://github.com/rishibanota/Bugseer) |
+| **🎯 Crosshair Customizer Pro** | Custom crosshair overlay app for Android with signed Amazon Appstore builds | **220+ downloads** · [GitHub](https://github.com/rishibanota/Crosshair-Customizer-Pro-App) |
+| **🤖 PocketAI** | On-device local LLM workspace for Android (llama.cpp GGUF, 100% offline) | **20 APK downloads** · [Live Site](https://pocketai.pages.dev/) · [Download APK](https://github.com/rishibanota/pocketai-app-download) |
+| **📄 FormReady KB** | Resize exam photos, signatures &amp; PDFs to exact KB limits (SSC, UPSC, IBPS, job forms) | **Amazon Appstore** · [Listing](https://www.amazon.com/dp/B0HTKHC76D) · [GitHub](https://github.com/rishibanota/formreadykb-app) |
+
+**🚧 Currently building:** **[ScanSend](https://github.com/rishibanota/scansend-app)** — zero-install QR file &amp; APK transfer for Android, Fire Tablet &amp; Fire TV — and **[FormReady KB](https://github.com/rishibanota/formreadykb-app)** releases on the Amazon Appstore.
+
+**📊 GitHub stats:** **800 contributions in 2026** · 106 active days · **65 repositories** (40 public) · **42 stars** · **7,900+ release downloads**
+
+**🧰 Stack:** `Python` · `Flutter / Dart` · `JavaScript / TypeScript` · `Android` · `Cloudflare Workers & Pages` · `React / Next.js`
 
 ---
 
@@ -34,9 +46,7 @@ I'm an **Information Technology student** at Mumbai University (SSJCOE, 2024–2
 
 ---
 
-## 🚀 Featured Flagship Projects
-
-Here are a few selected projects that showcase how I like to design, architect, and ship:
+## 🚀 More Projects & Live Demos
 
 | Project | Description | Stack / Links |
 | :--- | :--- | :--- |
@@ -149,23 +159,8 @@ I'm currently saving for a dedicated workstation to power heavier local AI exper
 
 ---
 
-<!-- Achievements: Pair Extraordinaire co-author test -->
-<!-- YOLO achievement test -->
-
----
-
 ## 💖 Sponsors
 
 <p align="center">
-  <b>These amazing people keep my free tools alive.</b><br/>
-  <sub>Your support covers hosting, domains and dev hardware — thank you! 🙏</sub>
-</p>
-
-<p align="center">
-<!-- sponsors --><i>No sponsors yet — you could be the first! 💖</i><!-- sponsors -->
-</p>
-
-<p align="center">
-  <a href="https://github.com/sponsors/rishibanota"><img src="https://img.shields.io/github/sponsors/rishibanota?label=Sponsors&style=for-the-badge&logo=github&color=EA4AAA" alt="Sponsors"/></a>
-  <a href="https://github.com/sponsors/rishibanota"><img src="https://img.shields.io/badge/Become%20a%20Sponsor-EA4AAA?style=for-the-badge" alt="Become a sponsor"/></a>
+  <!-- sponsors --><b>No sponsors yet — and I'm not accepting sponsorships right now.</b> If my tools save you time, the best support is a ⭐ on <a href="https://github.com/rishibanota/TryKaro">TryKaro</a> or <a href="https://github.com/rishibanota/Bugseer">Bugseer</a>, or sharing a project with someone who needs it.<!-- sponsors -->
 </p>
