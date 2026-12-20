@@ -162,5 +162,15 @@ I'm currently saving for a dedicated workstation to power heavier local AI exper
 ## 💖 Sponsors
 
 <p align="center">
-  <!-- sponsors --><b>No sponsors yet — and I'm not accepting sponsorships right now.</b> If my tools save you time, the best support is a ⭐ on <a href="https://github.com/rishibanota/TryKaro">TryKaro</a> or <a href="https://github.com/rishibanota/Bugseer">Bugseer</a>, or sharing a project with someone who needs it.<!-- sponsors -->
+  <b>Sponsorships are open — be the first to support my free tools! 💖</b><br/>
+  <sub>Your support covers hosting, domains, dev hardware, and time to ship regular free updates. Goal: 5 monthly sponsors.</sub>
+</p>
+
+<p align="center">
+  <!-- sponsors --><i>No sponsors yet — you could be the first!</i><!-- sponsors -->
+</p>
+
+<p align="center">
+  <a href="https://github.com/sponsors/rishibanota"><img src="https://img.shields.io/github/sponsors/rishibanota?label=Sponsors&style=for-the-badge&logo=github&color=EA4AAA" alt="Sponsors"/></a>
+  <a href="https://github.com/sponsors/rishibanota"><img src="https://img.shields.io/badge/Become%20a%20Sponsor-EA4AAA?style=for-the-badge" alt="Become a sponsor"/></a>
 </p>
