@@ -167,7 +167,7 @@ I'm currently saving for a dedicated workstation to power heavier local AI exper
 </p>
 
 <p align="center">
-  <!-- sponsors --><i>No sponsors yet — you could be the first!</i><!-- sponsors -->
+  <!-- sponsors --><i>No sponsors yet — you could be the first! 💖</i><!-- sponsors -->
 </p>
 
 <p align="center">
