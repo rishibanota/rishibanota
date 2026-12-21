@@ -153,18 +153,27 @@ I'm an **Information Technology student** at Mumbai University (SSJCOE, 2024–2
 
 ## 🖥️ Workstation Project
 
-I'm currently saving for a dedicated workstation to power heavier local AI experiments, Android builds, and 3D simulation workloads. Every bit of support or project share is immensely appreciated!
+I'm currently saving for a dedicated workstation to power heavier local AI experiments, Android builds, and 3D simulation workloads.
 
-👉 **[Support my development workstation build →](https://build-me-a-pc.vercel.app/)**
+**What sponsors get:**
+- 🔗 **Website Showcase + Backlink** — feature your website or product link on the public Hall of Legends leaderboard
+- 👑 **Top Sponsor Label & Spotlight Banner** — the #1 supporter claims the top spotlight slot with your name, message, and link
+
+👉 **[Claim the #1 Spotlight & support my workstation build →](https://build-me-a-pc.vercel.app/)**
 
 ---
 
 ## 💖 Sponsors
 
 <p align="center">
-  <b>Sponsorships are open — be the first to support my free tools! 💖</b><br/>
-  <sub>Your support covers hosting, domains, dev hardware, and time to ship regular free updates. Goal: 5 monthly sponsors.</sub>
+  <b>Sponsorships are open — be the first to claim the Top Sponsor spotlight! 💖</b><br/>
+  <sub>Sponsors can showcase their website/product with a backlink and get featured under a <b>Top Sponsor</b> label here &amp; on the workstation page. Goal: 5 monthly sponsors.</sub>
 </p>
+
+| Tier | What you get |
+| :--- | :--- |
+| **👑 Top Sponsor (#1)** | Top spotlight label + website showcase &amp; backlink on this README and [build-me-a-pc.vercel.app](https://build-me-a-pc.vercel.app/) |
+| **💖 Supporter** | Name &amp; website backlink listed on the Hall of Legends supporter wall |
 
 <p align="center">
   <!-- sponsors --><i>No sponsors yet — you could be the first! 💖</i><!-- sponsors -->
